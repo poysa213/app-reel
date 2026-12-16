@@ -1,0 +1,14 @@
+{
+  "name": "app-reel",
+  "description": "A free Claude skill that turns an app link into a 3D reel",
+  "owner": { "name": "app-reel" },
+  "plugins": [
+    {
+      "name": "app-reel",
+      "source": "./plugin",
+      "description": "Paste a link to your app and get a finished 3D reel: story, scene, voice, sound and captions. No video model, no cost per clip.",
+      "license": "MIT",
+      "homepage": "https://github.com/poysa213/app-reel"
+    }
+  ]
+}

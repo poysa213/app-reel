@@ -1,0 +1,7 @@
+{
+  "name": "app-reel",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "setup": "node plugin/skills/app-reel/scripts/setup.mjs", "test": "node --test test/*.test.mjs" }
+}

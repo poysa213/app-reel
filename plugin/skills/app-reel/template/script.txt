@@ -1,0 +1,4 @@
+# One phrase per line. [0.5] at the end of a line is the silence after it.
+You open one little box. [0.4]
+Something is inside.
+And it wants out.

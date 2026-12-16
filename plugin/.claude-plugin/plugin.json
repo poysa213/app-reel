@@ -1,0 +1,9 @@
+{
+  "name": "app-reel",
+  "version": "0.1.0",
+  "description": "Paste a link to your app and get a finished 3D reel for Instagram, TikTok and Shorts. It reads the app, picks one of three story formats and says why, writes the script, builds the 3D scene in code and renders the video with voice, sound and captions. No video model, no cost per clip.",
+  "homepage": "https://github.com/poysa213/app-reel",
+  "repository": "https://github.com/poysa213/app-reel",
+  "license": "MIT",
+  "keywords": ["reels", "shorts", "tiktok", "video", "marketing", "three-js", "animation", "indie-dev", "claude-code"]
+}

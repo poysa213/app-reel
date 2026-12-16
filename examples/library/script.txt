@@ -1,0 +1,27 @@
+# One phrase per line. [0.5] at the end of a line is the silence after it.
+You built the best app on your street.
+Nobody came. [0.45]
+So you ask AI which one to buy.
+And it sends out a tiny robot. [0.35]
+The robot doesn't try your app.
+It goes to the library.
+It reads what other people wrote. [0.35]
+Your rival is in this book.
+And this one.
+And this one. [0.4]
+You? [0.5]
+You're not in any of them. [0.5]
+Here's how you get in.
+Ask AI what your customer would ask.
+Then open the links under the answer.
+Those are the books it just read. [0.35]
+A list without you?
+Write to the person who made it.
+Nobody answers the question well?
+Write that page yourself.
+Put the answer in the first line.
+And put it on the shelf. [0.6]
+Now when somebody asks,
+the robot can find you. [0.8]
+Your app goes here.
+Link in bio.

@@ -1,0 +1,16 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
+      - run: npm ci --prefix plugin/skills/app-reel && npx --prefix plugin/skills/app-reel playwright install --with-deps chromium
+      - run: npm test
+      - name: The starter reel renders
+        run: |
+          S=plugin/skills/app-reel/scripts
+          node $S/new.mjs /tmp/reel && node $S/voice.mjs /tmp/reel --draft && node $S/render.mjs /tmp/reel --stills --quality 2
